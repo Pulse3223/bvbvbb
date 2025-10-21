@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.cdroleplay.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Disallow specific paths (if any)
+Disallow: /assets/js/
+Disallow: /assets/css/
+
+# Allow important resources
+Allow: /assets/images/
+Allow: /assets/fonts/
+Allow: /assets/music/
